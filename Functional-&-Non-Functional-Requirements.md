@@ -1,4 +1,3 @@
-# Functional and Non-Functional Requirements
 *FR = Functional*
 *NF = Non-Functional*
 
